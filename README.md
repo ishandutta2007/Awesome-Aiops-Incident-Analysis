@@ -124,34 +124,25 @@ A curated list of the best open-source AIOps incident analysis software, autonom
 
 
 
+## Sector Overview & Market Dynamics
+
+The global AIOps market is valued at approximately **$12.4 billion to $21.6 billion** in 2025 and is projected to reach **$40 billion to $50+ billion by 2030** (growing at a ~15%–22% CAGR). The sector is **moderately fragmented** and transitioning toward strategic consolidation: while the top five enterprise observability vendors control roughly 35%–40% of the market, a high volume of specialized AI SRE startups, point solutions, and open-source tools actively compete across niche incident-response and root-cause analysis workflows.
+
 ## SaaS / Hosted Platforms
 
-
-
-* [Dynatrace AI Incident Analysis (Davis AI)](https://dynatrace.com) - Causal, predictive, and generative AI engine combining Smartscape topology with automated root-cause analysis and incident impact assessment.
-
-* [Datadog Watchdog & Incident Management](https://datadoghq.com) - Algorithmic observability and incident response suite automatically detecting anomalies, correlating faulty deployments, and streamlining war-room collaboration.
-
-* [BigPanda](https://bigpanda.io) - AI-powered IT operations and event correlation platform turning noisy infrastructure alerts into actionable incidents with probable root-cause insights.
-
-* [Moogsoft (Dell Technologies)](https://moogsoft.com) - Enterprise AI-driven observability and AIOps platform specializing in alert noise reduction, algorithmic correlation, and early incident detection.
-
-* [PagerDuty AIOps & Advance](https://pagerduty.com) - Event intelligence and generative AI incident response platform reducing alert fatigue, surfacing probable root causes, and drafting status updates.
-
-* [Incident.io](https://incident.io) - Modern incident management platform featuring AI-assisted incident summaries, Slack/Teams war-room automation, and post-incident learning workflows.
-
-* [Rootly](https://rootly.com) - AI-native incident management and on-call platform automating alert triage, Slack/Teams coordination, root-cause timelines, and postmortems.
-
-* [Shoreline.io (NVIDIA)](https://shoreline.io) - Real-time incident automation and fleet remediation platform enabling SREs to debug across clusters and automate recurring incident fixes.
-
-* [Resolve AI](https://resolve.ai) - Autonomous AI production engineer that investigates alerts, navigates codebases and live telemetry, and resolves live production incidents.
-
-* [Traversal](https://traversal.com) - Autonomous AI SRE and incident investigation platform correlating telemetry, code changes, and system topology to pinpoint root causes.
-
-* [FireHydrant](https://firehydrant.com) - End-to-end incident management platform with AI-powered retrospective drafting, automated runbooks, and service catalog integration.
-
-* [Blameless](https://blameless.com) - SRE and incident resolution platform offering automated Slack/Teams workflows, SLO error budget tracking, and AI-assisted postmortems.
-
-* [Squadcast](https://squadcast.com) - Reliability automation platform uniting on-call alerting, incident response, deduplication rules, and post-incident reviews.
-
-* [New Relic AI](https://newrelic.com) - Full-stack observability assistant providing proactive alert correlation, guided root-cause analysis, and natural-language incident diagnostics.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Datadog Watchdog & Incident Management](https://datadoghq.com) | Algorithmic observability and incident response suite automatically detecting anomalies, correlating faulty deployments, and streamlining war-room collaboration. | $15/host/month (Infrastructure Pro, billed annually; APM from $31/host/mo) | Free forever up to 5 hosts with 1-day metric retention (core dashboards only) | ~$55B–$65B Market Cap (~$4.28B TTM Revenue) |
+| [Dynatrace AI Incident Analysis (Davis AI)](https://dynatrace.com) | Causal, predictive, and generative AI engine combining Smartscape topology with automated root-cause analysis and incident impact assessment. | ~$6–$25/host/month (Foundation/Infra list rate) + $0.17/GiB logs | 15-day full-access free trial (no permanent free tier) | ~$13.0B–$13.6B Market Cap (~$2.02B FY26 Revenue) |
+| [New Relic AI](https://newrelic.com) | Full-stack observability assistant providing proactive alert correlation, guided root-cause analysis, and natural-language incident diagnostics. | $10/month for 1st full user ($99/mo per additional full user) + $0.40/GB ingest | Free forever: 100 GB/month data ingest, 1 full user, unlimited basic users, 8-day retention | $6.5B Acquisition Valuation (~$926M FY23 Revenue) |
+| [Resolve AI](https://resolve.ai) | Autonomous AI production engineer that investigates alerts, navigates codebases and live telemetry, and resolves live production incidents. | Enterprise contracts (sales-quoted based on infrastructure & telemetry volume) | Guided enterprise Proof-of-Concept (PoC) / demo via sales (no public self-serve trial) | $1.5B Valuation (~$4M ARR) |
+| [BigPanda](https://bigpanda.io) | AI-powered IT operations and event correlation platform turning noisy infrastructure alerts into actionable incidents with probable root-cause insights. | ~$6,000/user/year (entry-level commercial packages; 20,000+ credit tiers) | ~4-week structured Proof of Value (POV) via sales (no public self-serve trial) | $1.2B Valuation (~$67M–$80M Est. Revenue) |
+| [PagerDuty AIOps & Advance](https://pagerduty.com) | Event intelligence and generative AI incident response platform reducing alert fatigue, surfacing probable root causes, and drafting status updates. | $21/user/month (Professional, billed annually; Starter platform $2,800/yr for 10 seats) | Free forever up to 5 users, 1 schedule, 1 escalation policy, 100 SMS/phone alerts/mo | ~$1.1B–$1.2B Market Cap (~$492.5M Annual Revenue) |
+| [Traversal](https://traversal.com) | Autonomous AI SRE and incident investigation platform correlating telemetry, code changes, and system topology to pinpoint root causes. | Enterprise contracts (sales-quoted based on data volume & SaaS/BYOC deployment) | Tailored enterprise Proof-of-Concept (PoC) via demo (no public self-serve trial) | $1.0B Valuation ($173M raised) |
+| [Incident.io](https://incident.io) | Modern incident management platform featuring AI-assisted incident summaries, Slack/Teams war-room automation, and post-incident learning workflows. | $15/user/month (Team, billed annually; +$10–$12/user/mo for On-Call add-on) | Free forever up to 5 users, Slack/Teams integration, 1 on-call setup, 1 status page | ~$400M Valuation (~$10M–$20M Est. ARR) |
+| [Shoreline.io (NVIDIA)](https://shoreline.io) | Real-time incident automation and fleet remediation platform enabling SREs to debug across clusters and automate recurring incident fixes. | Enterprise contracts (sales-quoted based on managed nodes/hosts) | Guided enterprise Proof-of-Concept (PoC) via NVIDIA/sales (no public self-serve trial) | ~$100M Acquisition Valuation (by NVIDIA) |
+| [FireHydrant](https://firehydrant.com) | End-to-end incident management platform with AI-powered retrospective drafting, automated runbooks, and service catalog integration. | $25/responder/month (Pro, billed annually) | Free forever up to 10 responders, 2 runbooks, 1 status page, 3 integrations | ~$88.7M Acquisition Valuation (by Freshworks; ~$42M Est. Revenue) |
+| [Moogsoft (Dell Technologies)](https://moogsoft.com) | Enterprise AI-driven observability and AIOps platform specializing in alert noise reduction, algorithmic correlation, and early incident detection. | ~$417–$833/month (baseline directory estimates; enterprise quotes via Dell) | Guided enterprise evaluation / trial via Dell sales (no public self-serve free tier) | Undisclosed Acquisition Valuation (by Dell; $92M–$94M prior funding) |
+| [Blameless](https://blameless.com) | SRE and incident resolution platform offering automated Slack/Teams workflows, SLO error budget tracking, and AI-assisted postmortems. | ~$10–$20/user/month (historical Essentials tier; now bundled via FireHydrant) | Limited small-team free tier / trial via FireHydrant ecosystem (strict caps on SSO & analytics) | Undisclosed Acquisition Valuation (by FireHydrant; ~$5M–$7.3M Est. ARR) |
+| [Rootly](https://rootly.com) | AI-native incident management and on-call platform automating alert triage, Slack/Teams coordination, root-cause timelines, and postmortems. | $20/user/month (Incident Response) + $20/user/month (On-Call) | 14-day free trial (no credit card required; no permanent free tier) | ~$48M Valuation (Series A; ~$4M–$8M Est. ARR) |
+| [Squadcast](https://squadcast.com) | Reliability automation platform uniting on-call alerting, incident response, deduplication rules, and post-incident reviews. | ~$9–$12/user/month (paid tiers) | Limited free tier / trial for small teams (restricted by user count & automation triggers) | ~$4.8M Early Valuation (~$7M–$10.9M Est. Revenue) |
