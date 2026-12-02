@@ -1,122 +1,78 @@
-# Awesome-Aiops-Incident-Analysis
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome AIOps Incident Analysis — Open-Source AI SREs, Alert Correlation & Incident Response" width="100%" />
+</p>
 
-# Awesome AIOps Incident Analysis [![Awesome](https://awesome.re)](https://awesome.re)
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Aiops-Incident-Analysis/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Aiops-Incident-Analysis?style=social" alt="GitHub stars" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🚀 Awesome AIOps Incident Analysis
 
+> **Top Open-Source AIOps, Autonomous AI SRE & Incident Analysis Tools** 🌟 *Star this repo if you find it useful!* 🌟
 
-Top Aiops Incident Analysis (Opensource) 🌟 Star if you like it! 🌟
-
-
-
-A curated list of the best open-source AIOps incident analysis software, autonomous AI SRE & root-cause investigation agents, alert correlation & noise reduction engines, incident response & ChatOps orchestration platforms (Incident.io / Rootly / PagerDuty alternatives), Kubernetes troubleshooting & auto-remediation tools, and commercial SaaS AIOps incident platforms.
-
-
-
-## Contents
-
-
-
-- [Open-Source Software](#open-source-software)
-
-  - [Autonomous AI Incident Investigation & SRE Agents](#autonomous-ai-incident-investigation--sre-agents)
-
-  - [AIOps Alert Correlation, Deduplication & Event Management](#aiops-alert-correlation-deduplication--event-management)
-
-  - [Open-Source Incident Response, On-Call & ChatOps Platforms (Incident.io / Rootly / PagerDuty Alternatives)](#open-source-incident-response-on-call--chatops-platforms-incidentio--rootly--pagerduty-alternatives)
-
-  - [Kubernetes & Infrastructure Diagnostics & Auto-Remediation (Shoreline Alternatives)](#kubernetes--infrastructure-diagnostics--auto-remediation-shoreline-alternatives)
-
-  - [Log Clustering, Distributed Tracing & Postmortem Analytics](#log-clustering-distributed-tracing--postmortem-analytics)
-
-- [SaaS / Hosted Platforms](#saas--hosted-platforms)
-
-- [Contributing](#contributing)
-
-- [License](#license)
-
-
+A curated, SEO-friendly directory of the best **open-source AIOps incident analysis software**, **autonomous AI SRE & root-cause investigation agents**, **alert correlation & noise reduction engines**, **incident response & ChatOps orchestration platforms** (Incident.io / Rootly / PagerDuty alternatives), **Kubernetes troubleshooting & auto-remediation tools**, and **commercial SaaS AIOps platforms** with transparent pricing, free-tier limits, and company valuations.
 
 ---
 
+## 📑 Table of Contents
 
+- [🛠️ Open-Source Software](#️-open-source-software)
+  - [🤖 Autonomous AI Incident Investigation & SRE Agents](#-autonomous-ai-incident-investigation--sre-agents)
+  - [🔔 AIOps Alert Correlation, Deduplication & Event Management](#-aiops-alert-correlation-deduplication--event-management)
+  - [🚨 Open-Source Incident Response, On-Call & ChatOps Platforms](#-open-source-incident-response-on-call--chatops-platforms)
+  - [☸️ Kubernetes & Infrastructure Diagnostics & Auto-Remediation](#️-kubernetes--infrastructure-diagnostics--auto-remediation)
+  - [📊 Log Clustering, Distributed Tracing & Postmortem Analytics](#-log-clustering-distributed-tracing--postmortem-analytics)
+- [📈 Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#saas--hosted-platforms)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-## Open-Source Software
+---
 
+## 🛠️ Open-Source Software
 
+### 🤖 Autonomous AI Incident Investigation & SRE Agents
 
-### Autonomous AI Incident Investigation & SRE Agents
+* **[HolmesGPT (Robusta)](https://holmesgpt.dev)** [![GitHub stars](https://img.shields.io/github/stars/robusta-dev/holmesgpt?style=social&color=white)](https://github.com/robusta-dev/holmesgpt/stargazers) — Open-source AI agent for alert investigation and root-cause analysis connecting to Prometheus, Kubernetes, Loki, Tempo, and GitHub.
+* **[AIOpsLab (Microsoft)](https://github.com/microsoft/AIOpsLab)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/AIOpsLab?style=social&color=white)](https://github.com/microsoft/AIOpsLab/stargazers) — Open-source framework and benchmark suite by Microsoft for building, testing, and evaluating autonomous AIOps and incident resolution agents.
+* **[OpsMate](https://github.com/jingkaihe/opsmate)** [![GitHub stars](https://img.shields.io/github/stars/jingkaihe/opsmate?style=social&color=white)](https://github.com/jingkaihe/opsmate/stargazers) — Open-source SRE AI assistant and workflow engine empowering engineers to troubleshoot infrastructure, run diagnostics, and automate runbooks via natural language.
 
+### 🔔 AIOps Alert Correlation, Deduplication & Event Management
 
+* **[Netdata](https://www.netdata.cloud)** [![GitHub stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers) — High-resolution, real-time infrastructure monitoring and unsupervised ML anomaly detection engine with automated alert correlation.
+* **[Keep](https://keephq.dev)** [![GitHub stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers) — Open-source AIOps and alert management platform featuring AI-driven alert correlation, deduplication, topology mapping, and automated incident workflows.
+* **[Alertmanager (Prometheus)](https://prometheus.io)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/alertmanager?style=social&color=white)](https://github.com/prometheus/alertmanager/stargazers) — Industry-standard open-source alert routing, grouping, inhibition, and deduplication engine for cloud-native observability stacks.
+* **[Riemann](https://riemann.io)** [![GitHub stars](https://img.shields.io/github/stars/riemann/riemann?style=social&color=white)](https://github.com/riemann/riemann/stargazers) — Low-latency distributed event stream processor for aggregating, correlating, and alerting on complex infrastructure event patterns.
+* **[Alerta](https://alerta.io)** [![GitHub stars](https://img.shields.io/github/stars/alerta/alerta?style=social&color=white)](https://github.com/alerta/alerta/stargazers) — Open-source monitoring system that consolidates and deduplicates alerts from multiple sources (Prometheus, Zabbix, CloudWatch, Nagios) for quick triage.
 
-* [HolmesGPT (Robusta)](https://holmesgpt.dev) - Open-source AI agent for alert investigation and root-cause analysis that connects to Prometheus, Kubernetes, Loki, Tempo, and GitHub to diagnose incidents automatically. ([Source Code](https://github.com))
+### 🚨 Open-Source Incident Response, On-Call & ChatOps Platforms
 
-* [IncidentFox](https://github.com) - Open-source AI SRE agent designed to triage production alerts, correlate metrics/logs/deployments, identify root causes, and draft incident postmortems.
+* **[Uptime Kuma](https://uptime.kuma.pet)** [![GitHub stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers) — Self-hosted monitoring and incident alerting tool with multi-channel notifications (Slack, PagerDuty, Discord, webhooks) and status pages.
+* **[Gatus](https://gatus.io)** [![GitHub stars](https://img.shields.io/github/stars/TwiN/gatus?style=social&color=white)](https://github.com/TwiN/gatus/stargazers) — Developer-oriented automated health dashboard and incident alerting platform supporting HTTP, DNS, TCP, and ICMP checks.
+* **[OneUptime](https://oneuptime.com)** [![GitHub stars](https://img.shields.io/github/stars/OneUptime/oneuptime?style=social&color=white)](https://github.com/OneUptime/oneuptime/stargazers) — Complete open-source observability and incident management platform combining status pages, on-call rotation, alerting, logs, traces, and postmortems.
+* **[Dispatch (Netflix)](https://github.com/Netflix/dispatch)** [![GitHub stars](https://img.shields.io/github/stars/Netflix/dispatch?style=social&color=white)](https://github.com/Netflix/dispatch/stargazers) — Open-source crisis and incident management orchestration framework integrating Slack, Jira, Google Docs, and Zoom for automated incident response.
+* **[Grafana OnCall (OSS)](https://grafana.com)** [![GitHub stars](https://img.shields.io/github/stars/grafana/oncall?style=social&color=white)](https://github.com/grafana/oncall/stargazers) — Developer-friendly open-source incident response and on-call management tool with alert grouping, escalation chains, and Slack/Telegram ChatOps.
+* **[GoAlert](https://goalert.me)** [![GitHub stars](https://img.shields.io/github/stars/target/goalert?style=social&color=white)](https://github.com/target/goalert/stargazers) — Open-source on-call scheduling, automated escalation, and incident notification system supporting SMS, voice calls, Slack, and webhooks.
+* **[Iris & Oncall (LinkedIn)](https://github.com/linkedin/oncall)** [![GitHub stars](https://img.shields.io/github/stars/linkedin/oncall?style=social&color=white)](https://github.com/linkedin/oncall/stargazers) — Open-source incident escalation and calendar-based on-call shift management tools built by LinkedIn SREs.
 
-* [OpsMate](https://github.com) - Open-source SRE AI assistant and workflow engine empowering engineers to troubleshoot infrastructure, run diagnostics, and automate runbooks via natural language.
+### ☸️ Kubernetes & Infrastructure Diagnostics & Auto-Remediation
 
-* [RCAgent](https://github.com) - Open-source tool-augmented LLM autonomous agent framework from Alibaba engineered for cloud incident analysis and log diagnostics.
+* **[K8sGPT](https://k8sgpt.ai)** [![GitHub stars](https://img.shields.io/github/stars/k8sgpt-ai/k8sgpt?style=social&color=white)](https://github.com/k8sgpt-ai/k8sgpt/stargazers) — CNCF open-source tool for scanning Kubernetes clusters, diagnosing pod/node/network issues, and explaining incident root causes in plain English.
+* **[Rundeck (Community Edition)](https://rundeck.com)** [![GitHub stars](https://img.shields.io/github/stars/rundeck/rundeck?style=social&color=white)](https://github.com/rundeck/rundeck/stargazers) — Open-source runbook automation and self-service operations console enabling safe incident diagnostics and remediation execution.
+* **[Robusta](https://robusta.dev)** [![GitHub stars](https://img.shields.io/github/stars/robusta-dev/robusta?style=social&color=white)](https://github.com/robusta-dev/robusta/stargazers) — Open-source Kubernetes troubleshooting and automation platform that enriches Prometheus alerts with pod logs, events, and automated remediation playbooks.
+* **[Botkube](https://botkube.io)** [![GitHub stars](https://img.shields.io/github/stars/kubeshop/botkube?style=social&color=white)](https://github.com/kubeshop/botkube/stargazers) — Open-source collaborative troubleshooting and monitoring assistant for Kubernetes integrated with Slack, Microsoft Teams, Discord, and AI diagnostics.
+* **[Keptn](https://keptn.sh)** [![GitHub stars](https://img.shields.io/github/stars/keptn/keptn?style=social&color=white)](https://github.com/keptn/keptn/stargazers) — CNCF cloud-native application lifecycle orchestration and SLO-driven automated remediation toolkit for Kubernetes.
 
-* [AIOpsLab (Microsoft)](https://github.com) - Open-source framework and benchmark suite by Microsoft for building, testing, and evaluating autonomous AIOps and incident resolution agents.
+### 📊 Log Clustering, Distributed Tracing & Postmortem Analytics
 
-
-
-### AIOps Alert Correlation, Deduplication & Event Management
-
-
-
-* [Keep](https://keephq.dev) - Open-source AIOps and alert management platform featuring AI-driven alert correlation, deduplication, topology mapping, and automated incident workflows. ([Source Code](https://github.com))
-
-* [Alertmanager (Prometheus)](https://prometheus.io) - Industry-standard open-source alert routing, grouping, inhibition, and deduplication engine for cloud-native observability stacks. ([Source Code](https://github.com))
-
-* [Alerta](https://alerta.io) - Open-source monitoring system that consolidates and deduplicates alerts from multiple sources (Prometheus, Zabbix, CloudWatch, Nagios) for quick at-a-glance triage. ([Source Code](https://github.com))
-
-* [Riemann](https://riemann.io) - Low-latency distributed event stream processor for aggregating, correlating, and alerting on complex infrastructure event patterns. ([Source Code](https://github.com))
-
-
-
-### Open-Source Incident Response, On-Call & ChatOps Platforms (Incident.io / Rootly / PagerDuty Alternatives)
-
-
-
-* [Dispatch (Netflix)](https://github.com) - Open-source crisis and incident management orchestration framework integrating Slack, Jira, Google Docs, and Zoom for automated incident response and postmortems.
-
-* [OneUptime](https://oneuptime.com) - Complete open-source observability and incident management platform combining status pages, on-call rotation, alerting, logs, traces, and postmortem workflows. ([Source Code](https://github.com))
-
-* [Grafana OnCall (OSS)](https://grafana.com) - Developer-friendly open-source incident response and on-call management tool with alert grouping, escalation chains, and Slack/Telegram chatops. ([Source Code](https://github.com))
-
-* [GoAlert](https://goalert.me) - Open-source on-call scheduling, automated escalation, and incident notification system supporting SMS, voice calls, Slack, and webhooks. ([Source Code](https://github.com))
-
-* [Iris & Oncall (LinkedIn)](https://github.com) - Open-source incident escalation and calendar-based on-call shift management tools built by LinkedIn SREs.
-
-
-
-### Kubernetes & Infrastructure Diagnostics & Auto-Remediation (Shoreline Alternatives)
-
-
-
-* [Robusta](https://robusta.dev) - Open-source Kubernetes troubleshooting and automation platform that enriches Prometheus alerts with pod logs, events, and automated remediation playbooks. ([Source Code](https://github.com))
-
-* [K8sGPT](https://k8sgpt.ai) - CNCF open-source tool for scanning Kubernetes clusters, diagnosing pod/node/network issues, and explaining incident root causes in plain English. ([Source Code](https://github.com))
-
-* [Botkube](https://botkube.io) - Open-source collaborative troubleshooting and monitoring assistant for Kubernetes integrated with Slack, Microsoft Teams, Discord, and AI diagnostics. ([Source Code](https://github.com))
-
-* [StackStorm](https://stackstorm.com) - Event-driven open-source automation platform ("IFTTT for Ops") used to wire monitoring alerts to automated diagnostic and self-healing remediation runbooks. ([Source Code](https://github.com))
-
-* [Rundeck (Community Edition)](https://rundeck.com) - Open-source runbook automation and self-service operations console enabling safe incident diagnostics and remediation execution. ([Source Code](https://github.com))
-
-
-
-### Log Clustering, Distributed Tracing & Postmortem Analytics
-
-
-
-* [Drain3 (IBM)](https://github.com) - Open-source online log template mining and streaming log parser used in AIOps pipelines to cluster millions of raw incident logs into structured events.
-
-* [LogAI (Salesforce)](https://github.com) - Open-source library for log analytics and intelligence supporting deep-learning log anomaly detection, clustering, and incident summarization.
-
-* [SigNoz](https://signoz.io) - Open-source APM, logs, and distributed tracing platform built on OpenTelemetry and ClickHouse for isolating failing microservices during incidents. ([Source Code](https://github.com))
-
-* [Jaeger](https://jaegertracing.io) - CNCF open-source distributed tracing platform for visualizing end-to-end request paths and cascading failures during outages. ([Source Code](https://github.com))
+* **[SigNoz](https://signoz.io)** [![GitHub stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers) — Open-source APM, logs, and distributed tracing platform built on OpenTelemetry and ClickHouse for isolating failing microservices during incidents.
+* **[Apache SkyWalking](https://skywalking.apache.org)** [![GitHub stars](https://img.shields.io/github/stars/apache/skywalking?style=social&color=white)](https://github.com/apache/skywalking/stargazers) — Open-source APM and distributed tracing system for cloud-native architectures with service topology analysis and anomaly detection.
+* **[Jaeger](https://jaegertracing.io)** [![GitHub stars](https://img.shields.io/github/stars/jaegertracing/jaeger?style=social&color=white)](https://github.com/jaegertracing/jaeger/stargazers) — CNCF open-source distributed tracing platform for visualizing end-to-end request paths and cascading failures during outages.
+* **[OpenTelemetry Collector](https://opentelemetry.io)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector/stargazers) — Vendor-agnostic telemetry pipeline for receiving, processing, and exporting logs, metrics, and traces for downstream AIOps analysis.
+* **[Drain3 (IBM)](https://github.com/logpai/Drain3)** [![GitHub stars](https://img.shields.io/github/stars/logpai/Drain3?style=social&color=white)](https://github.com/logpai/Drain3/stargazers) — Open-source online log template mining and streaming log parser used in AIOps pipelines to cluster millions of raw incident logs into structured events.
 
 
 
@@ -146,3 +102,20 @@ The global AIOps market is valued at approximately **$12.4 billion to $21.6 bill
 | [Blameless](https://blameless.com) | SRE and incident resolution platform offering automated Slack/Teams workflows, SLO error budget tracking, and AI-assisted postmortems. | ~$10–$20/user/month (historical Essentials tier; now bundled via FireHydrant) | Limited small-team free tier / trial via FireHydrant ecosystem (strict caps on SSO & analytics) | Undisclosed Acquisition Valuation (by FireHydrant; ~$5M–$7.3M Est. ARR) |
 | [Rootly](https://rootly.com) | AI-native incident management and on-call platform automating alert triage, Slack/Teams coordination, root-cause timelines, and postmortems. | $20/user/month (Incident Response) + $20/user/month (On-Call) | 14-day free trial (no credit card required; no permanent free tier) | ~$48M Valuation (Series A; ~$4M–$8M Est. ARR) |
 | [Squadcast](https://squadcast.com) | Reliability automation platform uniting on-call alerting, incident response, deduplication rules, and post-incident reviews. | ~$9–$12/user/month (paid tiers) | Limited free tier / trial for small teams (restricted by user count & automation triggers) | ~$4.8M Early Valuation (~$7M–$10.9M Est. Revenue) |
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Aiops-Incident-Analysis&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Aiops-Incident-Analysis&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome AIOps Incident Analysis**! 🙏 If this curated list helped you discover great tools or saved you time:
+
+- ⭐ **Star** this repository to help others find it
+- 🍴 **Fork** and contribute your favorite AIOps & SRE tools
+- 📢 **Share** it with your DevOps, SRE, and Platform Engineering teams
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing curation and maintenance!
